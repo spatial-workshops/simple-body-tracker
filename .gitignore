@@ -1,0 +1,10 @@
+.DS_Store
+/.build
+/build
+/models
+/.swiftpm
+*.xcodeproj
+xcuserdata/
+DerivedData/
+__pycache__/
+*.pyc
